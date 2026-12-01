@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --color-pantry-ink: #24312b;
+  --color-pantry-muted: #5e6b63;
+  --color-pantry-paper: #f4efe6;
+  --color-pantry-card: #fffdf8;
+  --color-pantry-sand: #efe6d6;
+  --color-pantry-line: #e3d8c6;
+  --color-pantry-disabled: #ddd4c4;
+  --color-pantry-leaf: #3c6b52;
+  --color-pantry-leaf-dark: #2d5240;
+  --color-pantry-orange: #c9843a;
+  --color-pantry-coral: #a84e30;
+  --color-pantry-coral-dark: #8c3f26;
+  --color-pantry-warn: #f8efe4;
+  --color-pantry-warn-ink: #7a3e24;
+  --color-pantry-warn-line: #ead3bf;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-pantry-paper);
+  color: var(--color-pantry-ink);
+  font-family: var(--font-sans);
+}
+
+button {
+  font: inherit;
+}
+
+.section-title {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.instagram-full,
+.instagram-full iframe {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
